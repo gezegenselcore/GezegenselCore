@@ -1069,7 +1069,15 @@ section {
   margin: 0;
   font-size: 0.92rem;
   color: var(--gc-ink-muted);
-  flex: 1;
+}
+
+/* Açıklama başlığın altında kalsın; butonlar kartın dibine otursun (yan yana kartlar hizalı) */
+.product-card > .gc-btn-stack {
+  margin-top: auto;
+}
+
+.product-card > p:not(.product-tagline) {
+  margin-bottom: 1rem;
 }
 
 .btn-play {
