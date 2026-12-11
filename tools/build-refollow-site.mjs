@@ -401,6 +401,16 @@ function productPage(loc, app, ui, ctx) {
         </div>`
       : "";
 
+  // ZIP indirme talimat videosu (seslendirmeli). Dilin videosu yoksa İngilizce gösterilir.
+  // Dosyalar: assets/refollow/zip-instruction/zip-{seg}.mp4 + .jpg (poster). Yeni dil eklemek için dosyayı koymak yeterli.
+  const zipSeg = fs.existsSync(path.join(ROOT, "assets/refollow/zip-instruction", `zip-${loc.seg}.mp4`)) ? loc.seg : "en";
+  const zipVideo = `
+        <div class="rf-page__video-wrap">
+          <video class="rf-page__video" controls playsinline preload="none" poster="/assets/refollow/zip-instruction/zip-${zipSeg}.jpg?v=20261211" title="${esc(t("home.zipInstructionVideoTitle"))}">
+            <source src="/assets/refollow/zip-instruction/zip-${zipSeg}.mp4?v=20261211" type="video/mp4">
+          </video>
+        </div>`;
+
   const card = (emoji, title, body) => `          <li class="rf-page__card">
             <span class="rf-page__emoji" aria-hidden="true">${emoji}</span>${title ? `\n            <h3>${esc(title)}</h3>` : ""}
             ${body}
@@ -437,7 +447,7 @@ ${PRO_FEATURES.map(([k, e]) =>
 ).join("\n")}
         </ul>
 
-        <h2 class="rf-page__heading">${esc(t("about.howToUseTitle"))}</h2>
+        <h2 class="rf-page__heading">${esc(t("about.howToUseTitle"))}</h2>${zipVideo}
         <ol class="rf-page__grid rf-page__grid--steps">
 ${card("📲", t("home.zipCreateSectionTitle"), `<p>${rich(t("home.zipCreateSteps"))}</p>`)}
 ${card("📂", t("home.zipDownloadSectionTitle"), `<p>${rich(t("home.zipDownloadSteps"))}</p>`)}
