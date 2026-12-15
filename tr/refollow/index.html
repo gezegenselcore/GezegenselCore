@@ -37,8 +37,8 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="shortcut icon" href="/favicon.ico">
   <title>ReFollow: Instagram'da seni takip etmeyenleri şifresiz gör</title>
-  <meta name="description" content="ReFollow, Instagram'ın resmi veri dışa aktarma dosyasını (JSON/ZIP) telefonunda analiz eder. Giriş yok, şifre yok. Seni takip etmeyenleri, hayranlarını, karşılıklı takipleri ve değişiklikleri gör.">
-  <link rel="stylesheet" href="/style.css?v=global16">
+  <meta name="description" content="ReFollow, Instagram'ın resmi veri dışa aktarma dosyasını (JSON/ZIP) veya Dropbox aktarımını telefonunda analiz eder. Giriş yok, şifre yok. Seni takip etmeyenleri, hayranlarını, karşılıklı takipleri ve değişiklikleri gör.">
+  <link rel="stylesheet" href="/style.css?v=global17">
   <link rel="canonical" href="https://gezegenselcore.com/tr/refollow/" />
   <link rel="alternate" hreflang="tr" href="https://gezegenselcore.com/tr/refollow/" />
   <link rel="alternate" hreflang="en" href="https://gezegenselcore.com/en/refollow/" />
@@ -57,7 +57,7 @@
   <meta property="og:site_name" content="GezegenselCore" />
   <meta property="og:url" content="https://gezegenselcore.com/tr/refollow/" />
   <meta property="og:title" content="ReFollow: Instagram'da seni takip etmeyenleri şifresiz gör" />
-  <meta property="og:description" content="ReFollow, Instagram'ın resmi veri dışa aktarma dosyasını (JSON/ZIP) telefonunda analiz eder. Giriş yok, şifre yok. Seni takip etmeyenleri, hayranlarını, karşılıklı takipleri ve değişiklikleri gör." />
+  <meta property="og:description" content="ReFollow, Instagram'ın resmi veri dışa aktarma dosyasını (JSON/ZIP) veya Dropbox aktarımını telefonunda analiz eder. Giriş yok, şifre yok. Seni takip etmeyenleri, hayranlarını, karşılıklı takipleri ve değişiklikleri gör." />
   <meta property="og:image" content="https://gezegenselcore.com/assets/icons/ReFollow_icon.png" />
   <meta property="og:locale" content="tr" />
   <script type="application/ld+json">
@@ -75,7 +75,7 @@
         "url": "https://gezegenselcore.com/tr/refollow/",
         "installUrl": "https://play.google.com/store/apps/details?id=com.refollow.app",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.refollow.app",
-        "softwareVersion": "3.3.7",
+        "softwareVersion": "3.5.0",
         "image": "https://gezegenselcore.com/assets/icons/ReFollow_icon.png",
         "inLanguage": [
           "tr",
@@ -107,7 +107,10 @@
           "Kategori listelerini CSV olarak dışa aktar ve paylaş (Pro)",
           "Biyometrik uygulama kilidi (parmak izi / Face ID)",
           "Ücretsiz sürüm reklam içerir. İlk analizin reklamsızdır, sonraki analizler kısa bir reklamla açılır.",
-          "Sana gelen takip istekleri; gönderdiğin ve bekleyen takip istekleri (Pro)"
+          "Sana gelen takip istekleri; gönderdiğin ve bekleyen takip istekleri (Pro)",
+          "Analiz listeleri açtığınız son profili (yeşil satır) hatırlar; kaldığınız yerden devam edersiniz",
+          "Dropbox ile otomatik alma, bir kez bağla, Instagram listeyi gönderince ReFollow kendisi alıp analiz eder (salt-okunur, şifresiz)",
+          "Dropbox ve Instagram ZIP için 12 dilde sesli, görselli adım adım talimat rehberi"
         ],
         "offers": {
           "@type": "Offer",
@@ -126,7 +129,7 @@
         "@id": "https://gezegenselcore.com/tr/refollow/#webpage",
         "url": "https://gezegenselcore.com/tr/refollow/",
         "name": "ReFollow: Instagram'da seni takip etmeyenleri şifresiz gör",
-        "description": "ReFollow, Instagram'ın resmi veri dışa aktarma dosyasını (JSON/ZIP) telefonunda analiz eder. Giriş yok, şifre yok. Seni takip etmeyenleri, hayranlarını, karşılıklı takipleri ve değişiklikleri gör.",
+        "description": "ReFollow, Instagram'ın resmi veri dışa aktarma dosyasını (JSON/ZIP) veya Dropbox aktarımını telefonunda analiz eder. Giriş yok, şifre yok. Seni takip etmeyenleri, hayranlarını, karşılıklı takipleri ve değişiklikleri gör.",
         "inLanguage": "tr",
         "about": {
           "@id": "https://gezegenselcore.com/#refollow-app"
@@ -175,6 +178,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Ücretsiz sürüm reklam içerir. İlk analizin reklamsızdır, sonraki analizler kısa bir reklamla açılır.\n\nPro aylık veya yıllık abonelikle alınır, dilediğin zaman Google Play'den iptal edebilirsin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dropbox ile otomatik alma nasıl çalışır ve güvenli mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Instagram listeni Dropbox'a göndersin, ReFollow oradan kendisi alsın. Önce Dropbox hesabını bağla; ReFollow yalnız Instagram dosyalarını okur, şifreni görmez.\n\n• Dropbox'ında yalnız okur, hiçbir şey silmez.\n• Bağlantı yalnız bu telefonda kalır.\n• İstediğin zaman Ayarlar'dan kesebilirsin."
             }
           }
         ]
@@ -246,6 +257,10 @@
         <div class="rf-lang-hint" data-rf-lang-hint hidden></div>
         <img class="rf-page__icon" src="/assets/icons/ReFollow_icon.png?v=20260915" width="120" height="120" alt="ReFollow">
         <h1 class="products__heading" id="rf-title">ReFollow</h1>
+        <div class="rf-page__badge-row">
+          <span class="rf-page__badge">✨ Güncel Sürüm · v3.5.0</span>
+          <span class="rf-page__badge">☁️ Dropbox ile otomatik al</span>
+        </div>
         <p class="rf-page__lead">Kişisel sosyal grafik analiz motoru</p>
         <div class="rf-page__video-wrap">
           <video class="rf-page__video" controls playsinline preload="metadata" poster="/assets/refollow/kadin-tr.jpg?v=20260915" title="ReFollow">
@@ -275,6 +290,86 @@
           </li>
         </ul>
 
+        <section class="rf-spotlight" aria-labelledby="rf-dropbox-title">
+          <div class="rf-spotlight__head">
+            <span class="rf-spotlight__kicker">☁️ Dropbox · ÖNERİLEN</span>
+            <h2 class="rf-spotlight__title" id="rf-dropbox-title">Listen Dropbox'tan kendiliğinden gelsin</h2>
+            <p class="rf-spotlight__sub">İndirme yok, dosya seçme yok.</p>
+          </div>
+          <div class="rf-page__visual-wrap">
+            <img class="rf-page__visual" src="/assets/refollow/dropbox-sync-hero.jpg?v=20261215" width="1280" height="720" loading="lazy" alt="ReFollow otomatik salt-okunur Dropbox bulut aktarımı ve cihaz içi analiz akışı">
+          </div>
+          <ol class="rf-spotlight__steps">
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">1</span>
+              <div>
+                <h3>Dropbox'ı bir kez bağla</h3>
+                <p>Ücretsiz Dropbox hesabı yeterli.</p>
+              </div>
+            </li>
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">2</span>
+              <div>
+                <h3>Yeni liste iste</h3>
+                <p>Instagram'ın sayfası hazır gelir, sadece onaylarsın.</p>
+              </div>
+            </li>
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">3</span>
+              <div>
+                <h3>Instagram Dropbox'a gönderir</h3>
+                <p>Genelde birkaç dakika sürer.</p>
+              </div>
+            </li>
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">4</span>
+              <div>
+                <h3>ReFollow kendisi analiz eder</h3>
+                <p>Uygulamayı açınca liste kendiliğinden gelir.</p>
+              </div>
+            </li>
+          </ol>
+          <ul class="rf-spotlight__privacy">
+            <li>🔒 Dropbox'ında yalnız okur, hiçbir şey silmez.</li>
+            <li>📱 Bağlantı yalnız bu telefonda kalır.</li>
+            <li>⚙️ İstediğin zaman Ayarlar'dan kesebilirsin.</li>
+          </ul>
+        </section>
+
+        <h2 class="rf-page__heading" id="yeni">Bu yıl senin için neler hazırladık</h2>
+        <p class="rf-page__prose">Yeni yıla girerken ReFollow'u daha kolay ve daha akıllı yaptık.</p>
+        <ul class="rf-page__grid">
+          <li class="rf-page__card rf-page__card--featured">
+            <span class="rf-page__emoji" aria-hidden="true">☁️</span>
+            <h3>Liste kendiliğinden gelsin</h3>
+            <p>Dropbox'ı bir kez bağla; Instagram listeni oraya göndersin, ReFollow kendisi alıp analiz etsin. İndirme yok, dosya seçme yok.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">🔊</span>
+            <h3>Sesli adım adım rehber</h3>
+            <p>Instagram'ın sayfası yarım ekran açılır; rehber her adımı sesli ve 12 dilde anlatır.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">🔔</span>
+            <h3>Listen hazır bildirimi</h3>
+            <p>Liste gelip analiz edilince ReFollow sana haber verir.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">👤</span>
+            <h3>Hesap adı otomatik</h3>
+            <p>Hesap adını sormadan dosyadan kendisi tanır.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">✅</span>
+            <h3>Hazır gelen dışa aktarma</h3>
+            <p>Tüm zamanlar, JSON ve doğru bilgi türü senin için önceden seçili.</p>
+          </li>
+        </ul>
+
+        <div class="rf-page__visual-wrap">
+          <img class="rf-page__visual" src="/assets/refollow/refollow-showcase.jpg?v=20261215" width="1280" height="720" loading="lazy" alt="ReFollow şifresiz, cihaz içi Instagram takipçi analizi ekranları">
+        </div>
+
         <h2 class="rf-page__heading">ReFollow ile şunları görebilirsiniz:</h2>
         <ul class="rf-page__list">
           <li>Sizi takip etmeyenler (ücretsiz: ilk 5; tam liste Pro)</li>
@@ -293,6 +388,9 @@
           <li>Biyometrik uygulama kilidi (parmak izi / Face ID)</li>
           <li>Ücretsiz sürüm reklam içerir. İlk analizin reklamsızdır, sonraki analizler kısa bir reklamla açılır.</li>
           <li>Sana gelen takip istekleri; gönderdiğin ve bekleyen takip istekleri (Pro)</li>
+          <li>Analiz listeleri açtığınız son profili (yeşil satır) hatırlar; kaldığınız yerden devam edersiniz</li>
+          <li>Dropbox ile otomatik alma, bir kez bağla, Instagram listeyi gönderince ReFollow kendisi alıp analiz eder (salt-okunur, şifresiz)</li>
+          <li>Dropbox ve Instagram ZIP için 12 dilde sesli, görselli adım adım talimat rehberi</li>
         </ul>
 
         <h2 class="rf-page__heading">ReFollow Pro</h2>
@@ -341,28 +439,25 @@
         </ul>
 
         <h2 class="rf-page__heading">Nasıl kullanılır?</h2>
+        <p class="rf-page__prose">İki yol var, ikisi de ücretsiz. Birine dokun, adım adım anlatalım.</p>
+        <ol class="rf-page__grid rf-page__grid--steps">
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">☁️</span>
+            <h3>Dropbox'tan otomatik al · ÖNERİLEN</h3>
+            <p>Dropbox'ı bir kez bağlarsın. Instagram listeni Dropbox'a gönderir, ReFollow kendisi alıp analiz eder. Dosya indirmek ya da seçmek yok.</p><ol><li>Dropbox'ı bağla</li><li>Aynı Dropbox hesabı</li><li>Yeni liste iste</li><li>Dropbox iznini onayla</li><li>Gerisi otomatik</li></ol>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">📲</span>
+            <h3>Instagram'dan manuel iste</h3>
+            <p>Instagram uygulamasında Profil → sağ üst ≡ menü<br>Hesaplar Merkezi → Bilgilerin ve izinlerin<br>Bilgileri dışa aktar → Dışa aktarım oluştur<br>Cihaza aktar → Format: JSON + Her Zaman<br>Dışa aktarımı başlat</p><p>5 ile 15 dakika bekle (Instagram’dan «ZIP hazır» e-postası da gelir)<br>Aynı ekrana dön → İndir’e bas<br>ZIP dosyasını kaydet</p>
+          </li>
+        </ol>
+        <p class="rf-page__prose">En kolayı ana ekrandaki Otomatik sekmesinde &quot;Dropbox'tan otomatik al&quot;: liste gelince ReFollow kendisi alıp analiz eder. Manuel sekmesinde Instagram'dan ZIP isteyip yükleyebilirsin. Adımlar &quot;Listeni alma talimatları&quot; kartında.</p>
         <div class="rf-page__video-wrap">
           <video class="rf-page__video" controls playsinline preload="none" poster="/assets/refollow/zip-instruction/zip-tr.jpg?v=20261211" title="ZIP indirme talimatı">
             <source src="/assets/refollow/zip-instruction/zip-tr.mp4?v=20261211" type="video/mp4">
           </video>
         </div>
-        <ol class="rf-page__grid rf-page__grid--steps">
-          <li class="rf-page__card">
-            <span class="rf-page__emoji" aria-hidden="true">📲</span>
-            <h3>Dışa aktarım oluştur</h3>
-            <p>Instagram uygulamasında Profil → sağ üst ≡ menü<br>Hesaplar Merkezi → Bilgilerin ve izinlerin<br>Bilgileri dışa aktar → Dışa aktarım oluştur<br>Cihaza aktar → Format: JSON + Her Zaman<br>Dışa aktarımı başlat</p>
-          </li>
-          <li class="rf-page__card">
-            <span class="rf-page__emoji" aria-hidden="true">📂</span>
-            <h3>ZIP’i indir</h3>
-            <p>5 ile 15 dakika bekle (Instagram’dan «ZIP hazır» e-postası da gelir)<br>Aynı ekrana dön → İndir’e bas<br>ZIP dosyasını kaydet</p>
-          </li>
-          <li class="rf-page__card">
-            <span class="rf-page__emoji" aria-hidden="true">✨</span>
-            <h3>Analiz Yap</h3>
-            <p>İndirdiğiniz ZIP dosyasını ReFollow ana ekranından yükleyin; analiz otomatik olarak başlar.</p>
-          </li>
-        </ol>
         <p class="rf-page__note"><strong>Zorunlu:</strong> JSON formatı ve Her Zaman seçilmelidir.</p>
 
         <h2 class="rf-page__heading">ReFollow Güvenlik Politikaları</h2>
@@ -418,6 +513,10 @@
             <summary>ReFollow ücretsiz mi?</summary>
             <div>Ücretsiz sürüm reklam içerir. İlk analizin reklamsızdır, sonraki analizler kısa bir reklamla açılır.<br><br>Pro aylık veya yıllık abonelikle alınır, dilediğin zaman Google Play'den iptal edebilirsin.</div>
           </details>
+          <details class="rf-faq__item">
+            <summary>Dropbox ile otomatik alma nasıl çalışır ve güvenli mi?</summary>
+            <div>Instagram listeni Dropbox'a göndersin, ReFollow oradan kendisi alsın. Önce Dropbox hesabını bağla; ReFollow yalnız Instagram dosyalarını okur, şifreni görmez.<br><br>• Dropbox'ında yalnız okur, hiçbir şey silmez.<br>• Bağlantı yalnız bu telefonda kalır.<br>• İstediğin zaman Ayarlar'dan kesebilirsin.</div>
+          </details>
         </div>
 
         <div class="rf-page__cta">
@@ -456,7 +555,7 @@
         <svg class="gc-footer-nav__icon gc-footer-nav__icon--brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
       </a>
     </nav>
-    <p class="site-footer__legal">© 2024 GezegenselCore. Tüm hakları saklıdır.</p>
+    <p class="site-footer__legal">© 2026 GezegenselCore. Tüm hakları saklıdır.</p>
   </footer>
   <script src="/assets/theme.js" defer></script>
   <script src="/assets/gc-home-parallax.js" defer></script>

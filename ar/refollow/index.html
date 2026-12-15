@@ -37,8 +37,8 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="shortcut icon" href="/favicon.ico">
   <title>ReFollow — اعرف من لا يتابعك على إنستغرام دون كلمة مرور</title>
-  <meta name="description" content="يحلّل ReFollow ملف تصدير بيانات إنستغرام الرسمي (JSON/ZIP) على هاتفك. لا تسجيل دخول ولا كلمة مرور. اعرف من لا يتابعك، والمعجبين، والمتابعات المتبادلة والتغييرات.">
-  <link rel="stylesheet" href="/style.css?v=global16">
+  <meta name="description" content="يحلّل ReFollow ملف تصدير بيانات إنستغرام الرسمي (JSON/ZIP) أو الاستيراد التلقائي من Dropbox على هاتفك. لا تسجيل دخول ولا كلمة مرور.">
+  <link rel="stylesheet" href="/style.css?v=global17">
   <link rel="canonical" href="https://gezegenselcore.com/ar/refollow/" />
   <link rel="alternate" hreflang="tr" href="https://gezegenselcore.com/tr/refollow/" />
   <link rel="alternate" hreflang="en" href="https://gezegenselcore.com/en/refollow/" />
@@ -57,7 +57,7 @@
   <meta property="og:site_name" content="GezegenselCore" />
   <meta property="og:url" content="https://gezegenselcore.com/ar/refollow/" />
   <meta property="og:title" content="ReFollow — اعرف من لا يتابعك على إنستغرام دون كلمة مرور" />
-  <meta property="og:description" content="يحلّل ReFollow ملف تصدير بيانات إنستغرام الرسمي (JSON/ZIP) على هاتفك. لا تسجيل دخول ولا كلمة مرور. اعرف من لا يتابعك، والمعجبين، والمتابعات المتبادلة والتغييرات." />
+  <meta property="og:description" content="يحلّل ReFollow ملف تصدير بيانات إنستغرام الرسمي (JSON/ZIP) أو الاستيراد التلقائي من Dropbox على هاتفك. لا تسجيل دخول ولا كلمة مرور." />
   <meta property="og:image" content="https://gezegenselcore.com/assets/icons/ReFollow_icon.png" />
   <meta property="og:locale" content="ar" />
   <script type="application/ld+json">
@@ -75,7 +75,7 @@
         "url": "https://gezegenselcore.com/ar/refollow/",
         "installUrl": "https://play.google.com/store/apps/details?id=com.refollow.app",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.refollow.app",
-        "softwareVersion": "3.3.7",
+        "softwareVersion": "3.5.0",
         "image": "https://gezegenselcore.com/assets/icons/ReFollow_icon.png",
         "inLanguage": [
           "tr",
@@ -107,7 +107,10 @@
           "تصدير قوائم الفئات كـ CSV ومشاركتها (Pro)",
           "قفل التطبيق البيومتري (بصمة / Face ID)",
           "تحتوي النسخة المجانية على إعلانات. تحليلك الأول بلا إعلانات، وتُفتح التحليلات التالية بإعلان قصير.",
-          "طلبات المتابعة التي وصلتك; طلبات المتابعة التي أرسلتها ولا تزال معلّقة (Pro)"
+          "طلبات المتابعة التي وصلتك; طلبات المتابعة التي أرسلتها ولا تزال معلّقة (Pro)",
+          "تتذكر القوائم آخر حساب فتحته (الصف الأخضر) حتى تُكمل دون التمرير من البداية",
+          "استيراد تلقائي من Dropbox — اربطه مرة واحدة ليجلب ReFollow قائمتك ويحللها تلقائيًا (للقراءة فقط دون كلمة مرور)",
+          "أدلة خطوة بخطوة بالصوت والصور بـ 12 لغة لـ Dropbox وملفات ZIP من إنستغرام"
         ],
         "offers": {
           "@type": "Offer",
@@ -126,7 +129,7 @@
         "@id": "https://gezegenselcore.com/ar/refollow/#webpage",
         "url": "https://gezegenselcore.com/ar/refollow/",
         "name": "ReFollow — اعرف من لا يتابعك على إنستغرام دون كلمة مرور",
-        "description": "يحلّل ReFollow ملف تصدير بيانات إنستغرام الرسمي (JSON/ZIP) على هاتفك. لا تسجيل دخول ولا كلمة مرور. اعرف من لا يتابعك، والمعجبين، والمتابعات المتبادلة والتغييرات.",
+        "description": "يحلّل ReFollow ملف تصدير بيانات إنستغرام الرسمي (JSON/ZIP) أو الاستيراد التلقائي من Dropbox على هاتفك. لا تسجيل دخول ولا كلمة مرور.",
         "inLanguage": "ar",
         "about": {
           "@id": "https://gezegenselcore.com/#refollow-app"
@@ -175,6 +178,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "تحتوي النسخة المجانية على إعلانات. تحليلك الأول بلا إعلانات، وتُفتح التحليلات التالية بإعلان قصير.\n\nPro اشتراك شهري أو سنوي، ويمكنك إلغاؤه في أي وقت من Google Play."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "كيف يعمل الاستيراد التلقائي عبر Dropbox وهل هو آمن؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "دع Instagram يرسل قائمتك إلى Dropbox وسيجلبها ReFollow تلقائيًا. اربط حساب Dropbox أولاً؛ يقرأ ReFollow ملفات Instagram فقط ولا يرى كلمة مرورك.\n\n• يقرأ Dropbox فقط ولا يحذف شيئًا.\n• يبقى الاتصال على هذا الهاتف.\n• يمكنك قطعه متى شئت من الإعدادات."
             }
           }
         ]
@@ -246,6 +257,10 @@
         <div class="rf-lang-hint" data-rf-lang-hint hidden></div>
         <img class="rf-page__icon" src="/assets/icons/ReFollow_icon.png?v=20260915" width="120" height="120" alt="ReFollow">
         <h1 class="products__heading" id="rf-title">ReFollow</h1>
+        <div class="rf-page__badge-row">
+          <span class="rf-page__badge">✨ أحدث إصدار · v3.5.0</span>
+          <span class="rf-page__badge">☁️ استيراد تلقائي عبر Dropbox</span>
+        </div>
         <p class="rf-page__lead">تحليل الرسم الاجتماعي الشخصي</p>
         <div class="rf-page__cta">
           <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.refollow.app" target="_blank" rel="noopener noreferrer" onclick="gtag_report_conversion('https://play.google.com/store/apps/details?id=com.refollow.app'); return false;">احصل عليه من Google Play</a>
@@ -270,6 +285,86 @@
           </li>
         </ul>
 
+        <section class="rf-spotlight" aria-labelledby="rf-dropbox-title">
+          <div class="rf-spotlight__head">
+            <span class="rf-spotlight__kicker">☁️ Dropbox · مُوصى به</span>
+            <h2 class="rf-spotlight__title" id="rf-dropbox-title">قائمتك تصل تلقائيًا من Dropbox</h2>
+            <p class="rf-spotlight__sub">بدون تنزيل أو اختيار ملفات.</p>
+          </div>
+          <div class="rf-page__visual-wrap">
+            <img class="rf-page__visual" src="/assets/refollow/dropbox-sync-hero.jpg?v=20261215" width="1280" height="720" loading="lazy" alt="مزامنة Dropbox التلقائية للقراءة فقط والتحليل المحلي على الجهاز في ReFollow">
+          </div>
+          <ol class="rf-spotlight__steps">
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">1</span>
+              <div>
+                <h3>اربط Dropbox مرة واحدة</h3>
+                <p>يكفي حساب Dropbox مجاني.</p>
+              </div>
+            </li>
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">2</span>
+              <div>
+                <h3>اطلب قائمة جديدة</h3>
+                <p>تفتح صفحة Instagram جاهزة وأنت تؤكد فقط.</p>
+              </div>
+            </li>
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">3</span>
+              <div>
+                <h3>يرسلها Instagram إلى Dropbox</h3>
+                <p>يستغرق عادة بضع دقائق.</p>
+              </div>
+            </li>
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">4</span>
+              <div>
+                <h3>يحللها ReFollow تلقائيًا</h3>
+                <p>افتح التطبيق وستصل القائمة وحدها.</p>
+              </div>
+            </li>
+          </ol>
+          <ul class="rf-spotlight__privacy">
+            <li>🔒 يقرأ Dropbox فقط ولا يحذف شيئًا.</li>
+            <li>📱 يبقى الاتصال على هذا الهاتف.</li>
+            <li>⚙️ يمكنك قطعه متى شئت من الإعدادات.</li>
+          </ul>
+        </section>
+
+        <h2 class="rf-page__heading" id="yeni">ما جهّزناه لك هذا العام</h2>
+        <p class="rf-page__prose">جعلنا ReFollow أسهل وأذكى مع بداية العام الجديد.</p>
+        <ul class="rf-page__grid">
+          <li class="rf-page__card rf-page__card--featured">
+            <span class="rf-page__emoji" aria-hidden="true">☁️</span>
+            <h3>قائمتك تصل وحدها</h3>
+            <p>اربط Dropbox مرة واحدة؛ يرسل إنستغرام قائمتك إليه ويجلبها ReFollow ويحللها. بلا تنزيل وبلا اختيار ملفات.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">🔊</span>
+            <h3>إرشاد صوتي خطوة بخطوة</h3>
+            <p>تُفتح صفحة إنستغرام في نصف الشاشة ويشرح الدليل كل خطوة صوتيًا بـ 12 لغة.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">🔔</span>
+            <h3>إشعار «قائمتك جاهزة»</h3>
+            <p>يخبرك ReFollow عندما تصل القائمة ويتم تحليلها.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">👤</span>
+            <h3>اسم الحساب تلقائيًا</h3>
+            <p>يتعرف ReFollow على اسم حسابك من الملف دون أن يسأل.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">✅</span>
+            <h3>تصدير مُعدّ مسبقًا</h3>
+            <p>كل الأوقات وJSON ونوع المعلومات الصحيح محددة مسبقًا لك.</p>
+          </li>
+        </ul>
+
+        <div class="rf-page__visual-wrap">
+          <img class="rf-page__visual" src="/assets/refollow/refollow-showcase.jpg?v=20261215" width="1280" height="720" loading="lazy" alt="عرض تحليل متابعي إنستغرام المحلي بدون كلمة مرور في ReFollow">
+        </div>
+
         <h2 class="rf-page__heading">مع ReFollow يمكنك رؤية:</h2>
         <ul class="rf-page__list">
           <li>حسابات لا تتابعك (مجاني: أول 5؛ القائمة الكاملة Pro)</li>
@@ -288,6 +383,9 @@
           <li>قفل التطبيق البيومتري (بصمة / Face ID)</li>
           <li>تحتوي النسخة المجانية على إعلانات. تحليلك الأول بلا إعلانات، وتُفتح التحليلات التالية بإعلان قصير.</li>
           <li>طلبات المتابعة التي وصلتك; طلبات المتابعة التي أرسلتها ولا تزال معلّقة (Pro)</li>
+          <li>تتذكر القوائم آخر حساب فتحته (الصف الأخضر) حتى تُكمل دون التمرير من البداية</li>
+          <li>استيراد تلقائي من Dropbox — اربطه مرة واحدة ليجلب ReFollow قائمتك ويحللها تلقائيًا (للقراءة فقط دون كلمة مرور)</li>
+          <li>أدلة خطوة بخطوة بالصوت والصور بـ 12 لغة لـ Dropbox وملفات ZIP من إنستغرام</li>
         </ul>
 
         <h2 class="rf-page__heading">ReFollow Pro</h2>
@@ -336,28 +434,25 @@
         </ul>
 
         <h2 class="rf-page__heading">كيفية الاستخدام؟</h2>
+        <p class="rf-page__prose">هناك طريقتان وكلتاهما مجانية. اضغط على إحداهما وسنرشدك خطوة بخطوة.</p>
+        <ol class="rf-page__grid rf-page__grid--steps">
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">☁️</span>
+            <h3>جلب تلقائي من Dropbox · مُوصى به</h3>
+            <p>اربط Dropbox مرة واحدة. يرسل إنستغرام قائمتك إليه، ويأخذها ReFollow ويحللها. لا تنزيل ولا اختيار ملفات.</p><ol><li>اربط Dropbox</li><li>حساب Dropbox نفسه</li><li>اطلب قائمة جديدة</li><li>وافق على وصول Dropbox</li><li>الباقي تلقائي</li></ol>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">📲</span>
+            <h3>اطلب يدويًا من Instagram</h3>
+            <p>في تطبيق إنستغرام: افتح الملف الشخصي → القائمة ☰ أعلى اليمين<br>مركز الحسابات → معلوماتك وأذوناتك<br>تنزيل معلوماتك → إنشاء تصدير<br>النقل إلى الجهاز → اختر JSON + كل الأوقات<br>بدء التصدير</p><p>انتظر 5–15 دقيقة (يرسل إنستغرام أيضًا بريدًا عندما يصبح ملف ZIP جاهزًا)<br>ارجع إلى نفس الشاشة → اضغط تنزيل<br>احفظ ملف ZIP</p>
+          </li>
+        </ol>
+        <p class="rf-page__prose">الأسهل: «الحصول من Dropbox تلقائيًا» في تبويب «تلقائي» بالشاشة الرئيسية؛ عندما تصل القائمة يأخذها ReFollow ويحللها. في تبويب «يدوي» يمكنك طلب ملف ZIP من إنستغرام وتحميله. الخطوات في بطاقة «كيف تحصل على قائمتك».</p>
         <div class="rf-page__video-wrap">
           <video class="rf-page__video" controls playsinline preload="none" poster="/assets/refollow/zip-instruction/zip-ar.jpg?v=20261211" title="تعليمات تحميل ZIP">
             <source src="/assets/refollow/zip-instruction/zip-ar.mp4?v=20261211" type="video/mp4">
           </video>
         </div>
-        <ol class="rf-page__grid rf-page__grid--steps">
-          <li class="rf-page__card">
-            <span class="rf-page__emoji" aria-hidden="true">📲</span>
-            <h3>إنشاء التصدير</h3>
-            <p>في تطبيق إنستغرام: افتح الملف الشخصي → القائمة ☰ أعلى اليمين<br>مركز الحسابات → معلوماتك وأذوناتك<br>تنزيل معلوماتك → إنشاء تصدير<br>النقل إلى الجهاز → اختر JSON + كل الأوقات<br>بدء التصدير</p>
-          </li>
-          <li class="rf-page__card">
-            <span class="rf-page__emoji" aria-hidden="true">📂</span>
-            <h3>تنزيل ملف ZIP</h3>
-            <p>انتظر 5–15 دقيقة (يرسل إنستغرام أيضًا بريدًا عندما يصبح ملف ZIP جاهزًا)<br>ارجع إلى نفس الشاشة → اضغط تنزيل<br>احفظ ملف ZIP</p>
-          </li>
-          <li class="rf-page__card">
-            <span class="rf-page__emoji" aria-hidden="true">✨</span>
-            <h3>ابدأ التحليل</h3>
-            <p>من الشاشة الرئيسية في ReFollow، ارفع ملف ZIP الذي نزّلته من إنستغرام؛ يبدأ التحليل تلقائيًا.</p>
-          </li>
-        </ol>
         <p class="rf-page__note"><strong>مطلوب:</strong> يجب اختيار تنسيق JSON و&quot;كل الوقت&quot;.</p>
 
         <h2 class="rf-page__heading">سياسات أمان ReFollow</h2>
@@ -413,6 +508,10 @@
             <summary>هل ReFollow مجاني؟</summary>
             <div>تحتوي النسخة المجانية على إعلانات. تحليلك الأول بلا إعلانات، وتُفتح التحليلات التالية بإعلان قصير.<br><br>Pro اشتراك شهري أو سنوي، ويمكنك إلغاؤه في أي وقت من Google Play.</div>
           </details>
+          <details class="rf-faq__item">
+            <summary>كيف يعمل الاستيراد التلقائي عبر Dropbox وهل هو آمن؟</summary>
+            <div>دع Instagram يرسل قائمتك إلى Dropbox وسيجلبها ReFollow تلقائيًا. اربط حساب Dropbox أولاً؛ يقرأ ReFollow ملفات Instagram فقط ولا يرى كلمة مرورك.<br><br>• يقرأ Dropbox فقط ولا يحذف شيئًا.<br>• يبقى الاتصال على هذا الهاتف.<br>• يمكنك قطعه متى شئت من الإعدادات.</div>
+          </details>
         </div>
 
         <div class="rf-page__cta">
@@ -451,7 +550,7 @@
         <svg class="gc-footer-nav__icon gc-footer-nav__icon--brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
       </a>
     </nav>
-    <p class="site-footer__legal">© 2024 GezegenselCore. جميع الحقوق محفوظة.</p>
+    <p class="site-footer__legal">© 2026 GezegenselCore. جميع الحقوق محفوظة.</p>
   </footer>
   <script src="/assets/theme.js" defer></script>
   <script src="/assets/gc-home-parallax.js" defer></script>

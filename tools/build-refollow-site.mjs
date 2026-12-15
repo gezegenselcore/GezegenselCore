@@ -337,6 +337,10 @@ function faqItems(app, ui, sl) {
     { q: ui.q4, a: `${get(app, "import.htmlHelpBody")}\n\n${get(app, "import.htmlHelpStep2")}` },
     // Uygulamadaki eski metin ("bazı bölümler için ödüllü reklam") güncel değil → mağaza metni v5
     { q: ui.q5, a: `${sl.freeNote}\n\n${sl.proNote}` },
+    {
+      q: ui.q6,
+      a: `${get(app, "dropbox.introBody")}\n\n• ${get(app, "dropboxIntro.privacy1")}\n• ${get(app, "dropboxIntro.privacy2")}\n• ${get(app, "dropboxIntro.privacy3")}`,
+    },
   ];
 }
 
@@ -353,7 +357,7 @@ ${indent}</details>`
 
 /* ---------- ürün sayfası ---------- */
 
-const FEATURE_KEYS = Array.from({ length: 16 }, (_, i) => `about.featuresItem${i + 1}`);
+const FEATURE_KEYS = Array.from({ length: 19 }, (_, i) => `about.featuresItem${i + 1}`);
 /**
  * Uygulamanın "Hakkında" listesi + mağaza metni v5 ile çelişen maddelerin düzeltmesi:
  *  2 Fans ve 3 Karşılıklı ücretsizde kilitli → (Pro)
@@ -411,10 +415,45 @@ function productPage(loc, app, ui, ctx) {
           </video>
         </div>`;
 
-  const card = (emoji, title, body) => `          <li class="rf-page__card">
+  const card = (emoji, title, body, featured = false) => `          <li class="rf-page__card${featured ? " rf-page__card--featured" : ""}">
             <span class="rf-page__emoji" aria-hidden="true">${emoji}</span>${title ? `\n            <h3>${esc(title)}</h3>` : ""}
             ${body}
           </li>`;
+
+  const stepList = (path) =>
+    `<ol>${Object.keys(app.pathGuide?.[path]?.steps || {})
+      .map((id) => `<li>${esc(t(`pathGuide.${path}.steps.${id}.title`))}</li>`)
+      .join("")}</ol>`;
+
+  const dropboxSpotlight = `
+        <section class="rf-spotlight" aria-labelledby="rf-dropbox-title">
+          <div class="rf-spotlight__head">
+            <span class="rf-spotlight__kicker">☁️ Dropbox · ${esc(t("guides.recommended"))}</span>
+            <h2 class="rf-spotlight__title" id="rf-dropbox-title">${esc(t("dropboxIntro.heroTitle"))}</h2>
+            <p class="rf-spotlight__sub">${esc(t("dropboxIntro.heroBody"))}</p>
+          </div>
+          <div class="rf-page__visual-wrap">
+            <img class="rf-page__visual" src="/assets/refollow/dropbox-sync-hero.jpg?v=20261215" width="1280" height="720" loading="lazy" alt="${esc(ui.dropboxVisualAlt)}">
+          </div>
+          <ol class="rf-spotlight__steps">
+${[1, 2, 3, 4]
+  .map(
+    (n) => `            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">${n}</span>
+              <div>
+                <h3>${esc(t(`dropboxIntro.step${n}Title`))}</h3>
+                <p>${esc(t(`dropboxIntro.step${n}Body`))}</p>
+              </div>
+            </li>`
+  )
+  .join("\n")}
+          </ol>
+          <ul class="rf-spotlight__privacy">
+            <li>🔒 ${esc(t("dropboxIntro.privacy1"))}</li>
+            <li>📱 ${esc(t("dropboxIntro.privacy2"))}</li>
+            <li>⚙️ ${esc(t("dropboxIntro.privacy3"))}</li>
+          </ul>
+        </section>`;
 
   const main = `  <main id="icerik">
     <section class="rf-page" aria-labelledby="rf-title">
@@ -422,6 +461,10 @@ function productPage(loc, app, ui, ctx) {
         <div class="rf-lang-hint" data-rf-lang-hint hidden></div>
         <img class="rf-page__icon" src="/assets/icons/ReFollow_icon.png?v=20260915" width="120" height="120" alt="ReFollow">
         <h1 class="products__heading" id="rf-title">ReFollow</h1>
+        <div class="rf-page__badge-row">
+          <span class="rf-page__badge">✨ ${esc(ui.versionBadge)} · v${esc(ctx.version)}</span>
+          <span class="rf-page__badge">☁️ ${esc(t("dropbox.title"))}</span>
+        </div>
         <p class="rf-page__lead">${esc(t("welcome.welcomeSubtitle"))}</p>${video}
         <div class="rf-page__cta">
           ${playButton(ui, ctx.play)}
@@ -433,6 +476,19 @@ ${card("📦", "", `<p>${rich(t("welcome.welcomeTrustLine2"))}</p>`)}
 ${card("📱", "", `<p>${rich(t("welcome.welcomeTrustLine3"))}</p>`)}
 ${card("🚫", "", `<p>${rich(t("welcome.welcomeNoteLocal"))}</p>`)}
         </ul>
+${dropboxSpotlight}
+
+        <h2 class="rf-page__heading" id="yeni">${esc(t("whatsNew.title"))}</h2>
+        <p class="rf-page__prose">${rich(t("whatsNew.subtitle"))}</p>
+        <ul class="rf-page__grid">
+${[["i1", "☁️", true], ["i3", "🔊", false], ["i4", "🔔", false], ["i5", "👤", false], ["i6", "✅", false]]
+  .map(([k, e, feat]) => card(e, t(`whatsNew.${k}t`), `<p>${rich(t(`whatsNew.${k}b`))}</p>`, feat))
+  .join("\n")}
+        </ul>
+
+        <div class="rf-page__visual-wrap">
+          <img class="rf-page__visual" src="/assets/refollow/refollow-showcase.jpg?v=20261215" width="1280" height="720" loading="lazy" alt="${esc(ui.showcaseVisualAlt)}">
+        </div>
 
         <h2 class="rf-page__heading">${esc(t("about.featuresTitle"))}</h2>
         <ul class="rf-page__list">
@@ -447,12 +503,13 @@ ${PRO_FEATURES.map(([k, e]) =>
 ).join("\n")}
         </ul>
 
-        <h2 class="rf-page__heading">${esc(t("about.howToUseTitle"))}</h2>${zipVideo}
+        <h2 class="rf-page__heading">${esc(t("about.howToUseTitle"))}</h2>
+        <p class="rf-page__prose">${rich(t("guides.subtitle"))}</p>
         <ol class="rf-page__grid rf-page__grid--steps">
-${card("📲", t("home.zipCreateSectionTitle"), `<p>${rich(t("home.zipCreateSteps"))}</p>`)}
-${card("📂", t("home.zipDownloadSectionTitle"), `<p>${rich(t("home.zipDownloadSteps"))}</p>`)}
-${card("✨", t("home.analyze"), `<p>${rich(t("about.howToUseFooter"))}</p>`)}
+${card("☁️", `${t("dropbox.button")} · ${t("guides.recommended")}`, `<p>${rich(t("pathGuide.dropbox.intro"))}</p>${stepList("dropbox")}`)}
+${card("📲", t("home.requestExportButton"), `<p>${rich(t("home.zipCreateSteps"))}</p><p>${rich(t("home.zipDownloadSteps"))}</p>`)}
         </ol>
+        <p class="rf-page__prose">${rich(t("about.howToUseFooter"))}</p>${zipVideo}
         <p class="rf-page__note"><strong>${esc(t("home.zipImportantLabel"))}:</strong> ${rich(t("home.uploadFileHintHowToBold"))}</p>
 
         <h2 class="rf-page__heading">${esc(t("launchInfo.title"))}</h2>
