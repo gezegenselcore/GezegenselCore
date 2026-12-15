@@ -37,8 +37,8 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="shortcut icon" href="/favicon.ico">
   <title>ReFollow — Descubre quién no te sigue en Instagram, sin contraseña</title>
-  <meta name="description" content="ReFollow analiza en tu teléfono el archivo oficial de exportación de datos de Instagram (JSON/ZIP). Sin inicio de sesión ni contraseña. Descubre quién no te sigue, tus fans, seguidores mutuos y cambios.">
-  <link rel="stylesheet" href="/style.css?v=global17">
+  <meta name="description" content="ReFollow analiza en tu teléfono la exportación oficial de Instagram (JSON/ZIP) o la transferencia automática desde Dropbox. Sin inicio de sesión ni contraseña. Descubre quién no te sigue, fans, mutuos y cambios.">
+  <link rel="stylesheet" href="/style.css?v=global18">
   <link rel="canonical" href="https://gezegenselcore.com/es/refollow/" />
   <link rel="alternate" hreflang="tr" href="https://gezegenselcore.com/tr/refollow/" />
   <link rel="alternate" hreflang="en" href="https://gezegenselcore.com/en/refollow/" />
@@ -57,7 +57,7 @@
   <meta property="og:site_name" content="GezegenselCore" />
   <meta property="og:url" content="https://gezegenselcore.com/es/refollow/" />
   <meta property="og:title" content="ReFollow — Descubre quién no te sigue en Instagram, sin contraseña" />
-  <meta property="og:description" content="ReFollow analiza en tu teléfono el archivo oficial de exportación de datos de Instagram (JSON/ZIP). Sin inicio de sesión ni contraseña. Descubre quién no te sigue, tus fans, seguidores mutuos y cambios." />
+  <meta property="og:description" content="ReFollow analiza en tu teléfono la exportación oficial de Instagram (JSON/ZIP) o la transferencia automática desde Dropbox. Sin inicio de sesión ni contraseña. Descubre quién no te sigue, fans, mutuos y cambios." />
   <meta property="og:image" content="https://gezegenselcore.com/assets/icons/ReFollow_icon.png" />
   <meta property="og:locale" content="es" />
   <script type="application/ld+json">
@@ -75,7 +75,7 @@
         "url": "https://gezegenselcore.com/es/refollow/",
         "installUrl": "https://play.google.com/store/apps/details?id=com.refollow.app",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.refollow.app",
-        "softwareVersion": "3.3.7",
+        "softwareVersion": "3.5.0",
         "image": "https://gezegenselcore.com/assets/icons/ReFollow_icon.png",
         "inLanguage": [
           "tr",
@@ -107,7 +107,10 @@
           "Exporta listas por categoría como CSV y compártelas (Pro)",
           "Bloqueo biométrico de la app (huella / Face ID)",
           "La versión gratuita incluye anuncios. Tu primer análisis no tiene anuncios; los siguientes se desbloquean con un anuncio corto.",
-          "Las solicitudes de seguimiento que recibiste; solicitudes de seguimiento enviadas que siguen pendientes (Pro)"
+          "Las solicitudes de seguimiento que recibiste; solicitudes de seguimiento enviadas que siguen pendientes (Pro)",
+          "Las listas recuerdan el último perfil que abriste (fila verde) para continuar sin volver al inicio",
+          "Importación automática desde Dropbox — conéctalo una vez y ReFollow obtiene y analiza tu lista automáticamente (solo lectura)",
+          "Guías paso a paso con voz e imágenes en 12 idiomas para Dropbox y ZIP de Instagram"
         ],
         "offers": {
           "@type": "Offer",
@@ -126,7 +129,7 @@
         "@id": "https://gezegenselcore.com/es/refollow/#webpage",
         "url": "https://gezegenselcore.com/es/refollow/",
         "name": "ReFollow — Descubre quién no te sigue en Instagram, sin contraseña",
-        "description": "ReFollow analiza en tu teléfono el archivo oficial de exportación de datos de Instagram (JSON/ZIP). Sin inicio de sesión ni contraseña. Descubre quién no te sigue, tus fans, seguidores mutuos y cambios.",
+        "description": "ReFollow analiza en tu teléfono la exportación oficial de Instagram (JSON/ZIP) o la transferencia automática desde Dropbox. Sin inicio de sesión ni contraseña. Descubre quién no te sigue, fans, mutuos y cambios.",
         "inLanguage": "es",
         "about": {
           "@id": "https://gezegenselcore.com/#refollow-app"
@@ -175,6 +178,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "La versión gratuita incluye anuncios. Tu primer análisis no tiene anuncios; los siguientes se desbloquean con un anuncio corto.\n\nPro es una suscripción mensual o anual. Puedes cancelarla cuando quieras desde Google Play."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo funciona la importación automática desde Dropbox y es segura?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Instagram envía tu lista a Dropbox y ReFollow la recoge solo. Primero conecta tu cuenta de Dropbox; ReFollow solo lee los archivos de Instagram y nunca ve tu contraseña.\n\n• Solo lee tu Dropbox, nunca borra nada.\n• La conexión queda en este teléfono.\n• Desconecta cuando quieras en Ajustes."
             }
           }
         ]
@@ -246,6 +257,10 @@
         <div class="rf-lang-hint" data-rf-lang-hint hidden></div>
         <img class="rf-page__icon" src="/assets/icons/ReFollow_icon.png?v=20260915" width="120" height="120" alt="ReFollow">
         <h1 class="products__heading" id="rf-title">ReFollow</h1>
+        <div class="rf-page__badge-row">
+          <span class="rf-page__badge">✨ Última Versión · v3.5.0</span>
+          <span class="rf-page__badge">☁️ Importar con Dropbox</span>
+        </div>
         <p class="rf-page__lead">Análisis de tu gráfico social</p>
         <div class="rf-page__cta">
           <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.refollow.app" target="_blank" rel="noopener noreferrer" onclick="gtag_report_conversion('https://play.google.com/store/apps/details?id=com.refollow.app'); return false;">Disponible en Google Play</a>
@@ -270,6 +285,86 @@
           </li>
         </ul>
 
+        <section class="rf-spotlight" aria-labelledby="rf-dropbox-title">
+          <div class="rf-spotlight__head">
+            <span class="rf-spotlight__kicker">☁️ Dropbox · RECOMENDADO</span>
+            <h2 class="rf-spotlight__title" id="rf-dropbox-title">Tu lista llega sola desde Dropbox</h2>
+            <p class="rf-spotlight__sub">Sin descargas ni elegir archivos.</p>
+          </div>
+          <div class="rf-page__visual-wrap">
+            <img class="rf-page__visual" src="/assets/refollow/dropbox-sync-hero.jpg?v=20261215" width="1280" height="720" loading="lazy" alt="Sincronización automática de solo lectura con Dropbox y análisis local en ReFollow">
+          </div>
+          <ol class="rf-spotlight__steps">
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">1</span>
+              <div>
+                <h3>Conecta Dropbox una vez</h3>
+                <p>Basta una cuenta gratuita de Dropbox.</p>
+              </div>
+            </li>
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">2</span>
+              <div>
+                <h3>Pide una lista nueva</h3>
+                <p>La página de Instagram se abre lista; solo confirmas.</p>
+              </div>
+            </li>
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">3</span>
+              <div>
+                <h3>Instagram la envía a Dropbox</h3>
+                <p>Suele tardar unos minutos.</p>
+              </div>
+            </li>
+            <li class="rf-spotlight__step">
+              <span class="rf-spotlight__num" aria-hidden="true">4</span>
+              <div>
+                <h3>ReFollow la analiza solo</h3>
+                <p>Abre la app y la lista llega sola.</p>
+              </div>
+            </li>
+          </ol>
+          <ul class="rf-spotlight__privacy">
+            <li>🔒 Solo lee tu Dropbox, nunca borra nada.</li>
+            <li>📱 La conexión queda en este teléfono.</li>
+            <li>⚙️ Desconecta cuando quieras en Ajustes.</li>
+          </ul>
+        </section>
+
+        <h2 class="rf-page__heading" id="yeni">Lo que preparamos para ti este año</h2>
+        <p class="rf-page__prose">Hicimos ReFollow más fácil e inteligente para empezar el nuevo año.</p>
+        <ul class="rf-page__grid">
+          <li class="rf-page__card rf-page__card--featured">
+            <span class="rf-page__emoji" aria-hidden="true">☁️</span>
+            <h3>Tu lista llega sola</h3>
+            <p>Conecta Dropbox una vez; Instagram envía tu lista allí y ReFollow la recoge y la analiza. Sin descargas ni elegir archivos.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">🔊</span>
+            <h3>Guía por voz paso a paso</h3>
+            <p>La página de Instagram se abre a media pantalla y la guía explica cada paso en 12 idiomas.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">🔔</span>
+            <h3>Aviso «Tu lista está lista»</h3>
+            <p>ReFollow te avisa cuando la lista llega y se analiza.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">👤</span>
+            <h3>Nombre de cuenta automático</h3>
+            <p>ReFollow reconoce el nombre de tu cuenta desde el archivo sin preguntar.</p>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">✅</span>
+            <h3>Exportación ya preparada</h3>
+            <p>Todo el tiempo, JSON y el tipo de información correcto ya están seleccionados.</p>
+          </li>
+        </ul>
+
+        <div class="rf-page__visual-wrap">
+          <img class="rf-page__visual" src="/assets/refollow/refollow-showcase.jpg?v=20261215" width="1280" height="720" loading="lazy" alt="Vista general del análisis local de seguidores de Instagram sin contraseña en ReFollow">
+        </div>
+
         <h2 class="rf-page__heading">Con ReFollow puedes ver:</h2>
         <ul class="rf-page__list">
           <li>Cuentas que no te siguen (gratis: primeros 5; lista completa Pro)</li>
@@ -288,6 +383,9 @@
           <li>Bloqueo biométrico de la app (huella / Face ID)</li>
           <li>La versión gratuita incluye anuncios. Tu primer análisis no tiene anuncios; los siguientes se desbloquean con un anuncio corto.</li>
           <li>Las solicitudes de seguimiento que recibiste; solicitudes de seguimiento enviadas que siguen pendientes (Pro)</li>
+          <li>Las listas recuerdan el último perfil que abriste (fila verde) para continuar sin volver al inicio</li>
+          <li>Importación automática desde Dropbox — conéctalo una vez y ReFollow obtiene y analiza tu lista automáticamente (solo lectura)</li>
+          <li>Guías paso a paso con voz e imágenes en 12 idiomas para Dropbox y ZIP de Instagram</li>
         </ul>
 
         <h2 class="rf-page__heading">ReFollow Pro</h2>
@@ -336,28 +434,25 @@
         </ul>
 
         <h2 class="rf-page__heading">¿Cómo se usa?</h2>
+        <p class="rf-page__prose">Hay dos formas, ambas gratis. Toca una y te guiamos paso a paso.</p>
+        <ol class="rf-page__grid rf-page__grid--steps">
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">☁️</span>
+            <h3>Obtener automáticamente de Dropbox · RECOMENDADO</h3>
+            <p>Conecta Dropbox una vez. Instagram envía tu lista allí y ReFollow la recoge y la analiza. Sin descargar ni elegir archivos.</p><ol><li>Conecta Dropbox</li><li>La misma cuenta de Dropbox</li><li>Pide una lista nueva</li><li>Aprueba el acceso a Dropbox</li><li>El resto es automático</li></ol>
+          </li>
+          <li class="rf-page__card">
+            <span class="rf-page__emoji" aria-hidden="true">📲</span>
+            <h3>Pedir manualmente en Instagram</h3>
+            <p>En la app de Instagram: Abrir Perfil → menú ☰ arriba a la derecha<br>Centro de cuentas → Tu información y permisos<br>Descargar tu información → Crear exportación<br>Transferir al dispositivo → elige JSON + Todo el tiempo<br>Iniciar exportación</p><p>Espera 5–15 minutos (Instagram también envía un correo cuando el ZIP está listo)<br>Vuelve a la misma pantalla → toca Descargar<br>Guarda el archivo ZIP</p>
+          </li>
+        </ol>
+        <p class="rf-page__prose">Lo más fácil: “Obtener de Dropbox automáticamente” en la pestaña Automático de la pantalla de inicio; cuando llega la lista, ReFollow la recoge y la analiza. En la pestaña Manual puedes pedir un ZIP a Instagram y cargarlo. Los pasos están en la tarjeta “Cómo obtener tu lista”.</p>
         <div class="rf-page__video-wrap">
           <video class="rf-page__video" controls playsinline preload="none" poster="/assets/refollow/zip-instruction/zip-es.jpg?v=20261211" title="Instrucciones de descarga ZIP">
             <source src="/assets/refollow/zip-instruction/zip-es.mp4?v=20261211" type="video/mp4">
           </video>
         </div>
-        <ol class="rf-page__grid rf-page__grid--steps">
-          <li class="rf-page__card">
-            <span class="rf-page__emoji" aria-hidden="true">📲</span>
-            <h3>Crear la exportación</h3>
-            <p>En la app de Instagram: Abrir Perfil → menú ☰ arriba a la derecha<br>Centro de cuentas → Tu información y permisos<br>Descargar tu información → Crear exportación<br>Transferir al dispositivo → elige JSON + Todo el tiempo<br>Iniciar exportación</p>
-          </li>
-          <li class="rf-page__card">
-            <span class="rf-page__emoji" aria-hidden="true">📂</span>
-            <h3>Descargar el ZIP</h3>
-            <p>Espera 5–15 minutos (Instagram también envía un correo cuando el ZIP está listo)<br>Vuelve a la misma pantalla → toca Descargar<br>Guarda el archivo ZIP</p>
-          </li>
-          <li class="rf-page__card">
-            <span class="rf-page__emoji" aria-hidden="true">✨</span>
-            <h3>Iniciar análisis</h3>
-            <p>En la pantalla de inicio de ReFollow, sube el ZIP que descargaste de Instagram; el análisis comenzará automáticamente.</p>
-          </li>
-        </ol>
         <p class="rf-page__note"><strong>Obligatorio:</strong> Debe seleccionarse el formato JSON y Todo el tiempo.</p>
 
         <h2 class="rf-page__heading">Políticas de seguridad de ReFollow</h2>
@@ -413,6 +508,10 @@
             <summary>¿ReFollow es gratis?</summary>
             <div>La versión gratuita incluye anuncios. Tu primer análisis no tiene anuncios; los siguientes se desbloquean con un anuncio corto.<br><br>Pro es una suscripción mensual o anual. Puedes cancelarla cuando quieras desde Google Play.</div>
           </details>
+          <details class="rf-faq__item">
+            <summary>¿Cómo funciona la importación automática desde Dropbox y es segura?</summary>
+            <div>Instagram envía tu lista a Dropbox y ReFollow la recoge solo. Primero conecta tu cuenta de Dropbox; ReFollow solo lee los archivos de Instagram y nunca ve tu contraseña.<br><br>• Solo lee tu Dropbox, nunca borra nada.<br>• La conexión queda en este teléfono.<br>• Desconecta cuando quieras en Ajustes.</div>
+          </details>
         </div>
 
         <div class="rf-page__cta">
@@ -451,7 +550,7 @@
         <svg class="gc-footer-nav__icon gc-footer-nav__icon--brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
       </a>
     </nav>
-    <p class="site-footer__legal">© 2024 GezegenselCore. Todos los derechos reservados.</p>
+    <p class="site-footer__legal">© 2026 GezegenselCore. Todos los derechos reservados.</p>
   </footer>
   <script src="/assets/theme.js" defer></script>
   <script src="/assets/gc-home-parallax.js" defer></script>

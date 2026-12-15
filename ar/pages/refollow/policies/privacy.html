@@ -37,8 +37,8 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="shortcut icon" href="/favicon.ico">
   <title>ReFollow — سياسة الخصوصية | GezegenselCore</title>
-  <meta name="description" content="ReFollow — سياسة الخصوصية. يحلّل ReFollow ملف تصدير بيانات إنستغرام الرسمي (JSON/ZIP) على هاتفك. لا تسجيل دخول ولا كلمة مرور. اعرف من لا يتابعك، والمعجبين، والمتابعات المتبادلة والتغييرات.">
-  <link rel="stylesheet" href="/style.css?v=global17">
+  <meta name="description" content="ReFollow — سياسة الخصوصية. يحلّل ReFollow ملف تصدير بيانات إنستغرام الرسمي (JSON/ZIP) أو الاستيراد التلقائي من Dropbox على هاتفك. لا تسجيل دخول ولا كلمة مرور.">
+  <link rel="stylesheet" href="/style.css?v=global18">
   <link rel="canonical" href="https://gezegenselcore.com/ar/pages/refollow/policies/privacy.html" />
   <link rel="alternate" hreflang="tr" href="https://gezegenselcore.com/tr/pages/refollow/policies/privacy.html" />
   <link rel="alternate" hreflang="en" href="https://gezegenselcore.com/en/pages/refollow/policies/privacy.html" />
@@ -57,7 +57,7 @@
   <meta property="og:site_name" content="GezegenselCore" />
   <meta property="og:url" content="https://gezegenselcore.com/ar/pages/refollow/policies/privacy.html" />
   <meta property="og:title" content="ReFollow — سياسة الخصوصية | GezegenselCore" />
-  <meta property="og:description" content="ReFollow — سياسة الخصوصية. يحلّل ReFollow ملف تصدير بيانات إنستغرام الرسمي (JSON/ZIP) على هاتفك. لا تسجيل دخول ولا كلمة مرور. اعرف من لا يتابعك، والمعجبين، والمتابعات المتبادلة والتغييرات." />
+  <meta property="og:description" content="ReFollow — سياسة الخصوصية. يحلّل ReFollow ملف تصدير بيانات إنستغرام الرسمي (JSON/ZIP) أو الاستيراد التلقائي من Dropbox على هاتفك. لا تسجيل دخول ولا كلمة مرور." />
   <meta property="og:image" content="https://gezegenselcore.com/assets/icons/ReFollow_icon.png" />
   <meta property="og:locale" content="ar" />
 </head>
@@ -137,8 +137,10 @@
       <p>الاشتراكات عبر Google Play Billing. تعالج Google عملية الشراء وحالة الاشتراك؛ لا نستلم بيانات بطاقتك. أكواد الترويج أو التجربة أو الخصم إن وُجدت ينشئها ويتحقق منها Google Play؛ لا نجمع الرمز ولا نخزّنه على خوادمنا.</p>
       <p>يستخدم التطبيق Firebase Crashlytics وFirebase Analytics (Google) لجمع تقارير أعطال/تشخيص مجهولة وتحليلات استخدام (مثل طراز الجهاز وإصدار النظام وإصدار التطبيق وتتبع المكدس واستخدام الشاشات أو الميزات) لإصلاح مشكلات الاستقرار وتحسين المنتج. لا يلزم تسجيل الدخول إلى Google أو حساب داخل التطبيق. لا تُستخدم هذه الخدمات لرفع قوائم المتابعين/المتابَعين على إنستغرام.</p>
       <p>لقياس إعلاناتنا، يستخدم التطبيق Meta (Facebook) SDK. يرسل إلى Meta أحداث التطبيق مثل التثبيت وفتح التطبيق وبدء اشتراك Pro، مع معلومات الجهاز ومعرّف الإعلانات الخاص بجهازك، لنعرف أي الإعلانات أدت إلى عمليات التثبيت. لا يُرسل ملف تصدير Instagram أو قوائم المتابعين/المتابَعين أو أسماء المستخدمين إلى Meta أبدًا. يمكنك إعادة تعيين معرّف الإعلانات أو حذفه من إعدادات Android.</p>
+      <p>الاستيراد السحابي الاختياري (Dropbox): إذا اخترت ربط Dropbox، يستخدم ReFollow أذونات قراءة فقط عبر OAuth 2.0 PKCE للعثور على ملفات تصدير المتابعين/المتابَعين من Instagram وتنزيلها على جهازك للتحليل المحلي فقط. لا يعدّل ReFollow ملفات Dropbox أو يحذفها ولا يرفعها إلى خوادمنا أبدًا؛ ويُحفظ رمز التحديث في التخزين الآمن على جهازك فقط ويُلغى لدى Dropbox عند قطع الاتصال.</p>
+      <p>الإشعارات والسجلات الصغيرة على الجهاز: إذا سمحت بذلك، يعرض ReFollow إشعارات محلية فقط تُنشأ على جهازك («قائمتك جاهزة» عندما تصل قائمة من Dropbox ويتم تحليلها، والتذكيرات التي تفعّلها)؛ لا يُستخدم أي خادم أو خدمة إشعارات فورية. لحفظ التحليل في الحساب الصحيح، يُقرأ اسم مستخدم إنستغرام من ملف التصدير على جهازك ويمكنك تغييره في أي وقت. لمنع إعادة استخدام خصم «مرحبًا بعودتك»، تُحفظ علامتان لا تحتويان على معلومات شخصية («كان Pro سابقًا»، «استُخدم الخصم») في Google Block Store، أي في نسخة الجهاز الاحتياطية لحساب Google الخاص بك؛ ولا تُرسل إلينا.</p>
       <p>للاستفسار: <a href="mailto:support@gezegenselcore.com">support@gezegenselcore.com</a></p>
-      <p>آخر تحديث: 11 ديسمبر 2026</p>
+      <p>آخر تحديث: 15 ديسمبر 2026</p>
       <p>هذا التطبيق غير تابع رسميًا لـ Instagram أو Meta.</p>
       <p>في النسخة المجانية تعرض قائمة غير المتابعين معاينة لأول 5 أسماء؛ القائمة الكاملة ميزة Pro.</p>
       <div class="gc-btn-stack">
@@ -173,7 +175,7 @@
         <svg class="gc-footer-nav__icon gc-footer-nav__icon--brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
       </a>
     </nav>
-    <p class="site-footer__legal">© 2024 GezegenselCore. جميع الحقوق محفوظة.</p>
+    <p class="site-footer__legal">© 2026 GezegenselCore. جميع الحقوق محفوظة.</p>
   </footer>
   <script src="/assets/theme.js" defer></script>
   <script src="/assets/gc-home-parallax.js" defer></script>

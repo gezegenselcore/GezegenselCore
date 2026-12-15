@@ -14,7 +14,7 @@ const ROOT = path.join(__dirname, "..");
 const SKIP_FILES = new Set(["tr/index.html", "en/index.html"]);
 
 /** Tüm HTML’lerde style önbürücüsü (tek tip). */
-const STYLE_QUERY = "global17";
+const STYLE_QUERY = "global18";
 
 /** Google Ads (AW) site-wide tag + ReFollow Play dönüşüm yardımcısı. */
 const GTAG_SNIPPET = `  <!-- Google tag (gtag.js) -->
