@@ -433,7 +433,7 @@ function productPage(loc, app, ui, ctx) {
             <p class="rf-spotlight__sub">${esc(t("dropboxIntro.heroBody"))}</p>
           </div>
           <div class="rf-page__visual-wrap">
-            <img class="rf-page__visual" src="/assets/refollow/dropbox-sync-hero.jpg?v=20261215" width="1280" height="720" loading="lazy" alt="${esc(ui.dropboxVisualAlt)}">
+            <img class="rf-page__visual" src="/assets/refollow/dropbox-sync-hero.jpg?v=20261218" width="1280" height="720" loading="lazy" alt="${esc(ui.dropboxVisualAlt)}">
           </div>
           <ol class="rf-spotlight__steps">
 ${[1, 2, 3, 4]
@@ -487,7 +487,7 @@ ${[["i1", "☁️", true], ["i3", "🔊", false], ["i4", "🔔", false], ["i5", 
         </ul>
 
         <div class="rf-page__visual-wrap">
-          <img class="rf-page__visual" src="/assets/refollow/refollow-showcase.jpg?v=20261215" width="1280" height="720" loading="lazy" alt="${esc(ui.showcaseVisualAlt)}">
+          <img class="rf-page__visual" src="/assets/refollow/refollow-showcase.jpg?v=20261218" width="1280" height="720" loading="lazy" alt="${esc(ui.showcaseVisualAlt)}">
         </div>
 
         <h2 class="rf-page__heading">${esc(t("about.featuresTitle"))}</h2>
