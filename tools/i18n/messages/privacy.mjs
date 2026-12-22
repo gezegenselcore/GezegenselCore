@@ -42,8 +42,8 @@ export const PRIVACY = {
     "Site privacy notice"
   ),
   "privacy.intro": L(
-    "Bu site statiktir: tarayıcıda kişisel veri toplamıyoruz; çerez veya izleme kullanmıyoruz. <strong>Anima</strong> ve <strong>ReFollow</strong> uygulamaları kendi gizlilik kurallarıyla çalışır — aşağıdaki bağlantılar resmi uygulama metinleridir.",
-    "This site is static: we do not collect personal data in the browser and do not use cookies or tracking here. <strong>Anima</strong> and <strong>ReFollow</strong> follow their own privacy rules—the links below are the official app documents."
+    "Bu sitede üyelik veya form yoktur; senden kişisel bilgi istemeyiz. Reklamlarımızın sonucunu ölçmek için Google Ads etiketi kullanırız: Google bu amaçla çerez yerleştirebilir ve IP adresi, tarayıcı ve ziyaret edilen sayfa bilgilerini işleyebilir (<a href=\"https://policies.google.com/technologies/partner-sites\">ayrıntılar</a>). Çerezleri tarayıcı ayarlarından engelleyebilirsin; site çalışmaya devam eder. <strong>Anima</strong> ve <strong>ReFollow</strong> uygulamaları kendi gizlilik kurallarıyla çalışır — aşağıdaki bağlantılar resmi uygulama metinleridir.",
+    "This site has no accounts or forms and does not ask you for personal information. We use the Google Ads tag to measure how our ads perform: for this purpose Google may set cookies and process your IP address, browser and page visit data (<a href=\"https://policies.google.com/technologies/partner-sites\">details</a>). You can block cookies in your browser settings; the site keeps working. <strong>Anima</strong> and <strong>ReFollow</strong> follow their own privacy rules—the links below are the official app documents."
   ),
   "privacy.h3_apps": L(
     "Uygulama gizlilik politikaları",
