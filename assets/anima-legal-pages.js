@@ -69,7 +69,8 @@
   }
 
   function contentLang(ui) {
-    return ui === "tr" ? "tr" : "en";
+    if (ui === "tr") return "tr";
+    return document.getElementById("anima-block-" + ui) ? ui : "en";
   }
 
   function bcp47(ui) {
@@ -88,6 +89,12 @@
         el.style.textAlign = "left";
       }
     });
+    // Çevrilmiş gövde (varsa) kendi yönünde gösterilir.
+    var own = document.getElementById("anima-block-" + ui);
+    if (own && ui !== "tr" && ui !== "en") {
+      own.setAttribute("dir", rtl ? "rtl" : "ltr");
+      own.style.textAlign = rtl ? "right" : "left";
+    }
   }
 
   function persist(ui) {
@@ -110,9 +117,11 @@
     var c = contentLang(ui);
     trBlock.hidden = c !== "tr";
     enBlock.hidden = c !== "en";
+    var ownBlock = document.getElementById("anima-block-" + ui);
+    if (ownBlock && ui !== "tr" && ui !== "en") ownBlock.hidden = c !== ui;
 
     if (banner) {
-      var msg = FALLBACK_BANNER[ui] || "";
+      var msg = c === ui ? "" : (FALLBACK_BANNER[ui] || "");
       if (msg) {
         banner.textContent = msg;
         banner.hidden = false;
