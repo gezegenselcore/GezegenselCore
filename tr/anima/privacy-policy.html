@@ -109,7 +109,7 @@
     </ul>
 
     <h2>1. Veri sorumlusu</h2>
-    <p><strong>Veri sorumlusu:</strong> GezegenselCore<br /><strong>E-posta:</strong> <a href="mailto:support@gezegenselcore.com">support@gezegenselcore.com</a></p>
+    <p><strong>Veri sorumlusu:</strong> Yasemin ÇOPUR (GezegenselCore markası; Türkiye)<br /><strong>E-posta:</strong> <a href="mailto:support@gezegenselcore.com">support@gezegenselcore.com</a></p>
     <p>GezegenselCore; Anima'yı Google Play'de ve Apple App Store'da sunan geliştiricinin markasıdır. Bu metinde "biz" ifadesi veri sorumlusunu anlatır.</p>
 
     <h2>2. Hangi verileri işliyoruz?</h2>
@@ -148,6 +148,7 @@
       <li><strong>Firebase App Check:</strong> Uygulamanın gerçek ve değiştirilmemiş olduğunu doğrulamak için Android'de Google Play Integrity, iPhone'da Apple App Attest üzerinden cihaz doğrulama belirteci.</li>
       <li><strong>Firebase Cloud Messaging:</strong> Bildirim göndermek için cihazına özgü bildirim belirteci (Cloud Firestore'da saklanır). iPhone'da bildirimler Apple Push Notification hizmeti üzerinden iletilir.</li>
     </ul>
+    <p>Firebase Analytics ve Crashlytics <strong>isteğe bağlıdır ve varsayılan olarak kapalıdır</strong>: yalnızca onay ekranındaki ayrı (işaretsiz) kutuyu işaretlersen veya Profil → Gizlilik & Veri'den açarsan çalışır. Kapalıyken bu veriler toplanmaz ve Analytics uygulama örneği kimliği RevenueCat'e iletilmez. İstediğin zaman kapatabilirsin; kapattığında cihazdaki Analytics kimliği sıfırlanır ve gönderilmemiş hata raporları silinir. Daha önce gönderilmiş veriler saklama süresi (bölüm 6) sonunda silinir. Rızanı vermemen veya geri çekmen uygulamanın hiçbir özelliğini kısıtlamaz.</p>
     <h3>2.6 Destek yazışmaları</h3>
     <p>Bize e-posta yazarsan e-posta adresini ve yazışma içeriğini, talebini yanıtlamak için işleriz.</p>
     <h3>2.7 İşlemediğimiz veriler</h3>
@@ -160,10 +161,11 @@
         <tbody>
           <tr><td>Hesap oluşturmak, giriş ve profil</td><td>Hesap ve profil verileri</td><td>Sözleşmenin kurulması ve ifası (m.5/2-c)</td><td>Sözleşmenin ifası (m.6/1-b)</td></tr>
           <tr><td>Pro aboneliği sunmak ve doğrulamak</td><td>Abonelik verileri, kullanıcı kimliği</td><td>Sözleşmenin ifası (m.5/2-c)</td><td>Sözleşmenin ifası (m.6/1-b)</td></tr>
-          <tr><td>"Dün gece" uyku kartını göstermek</td><td>Uyku verisi (cihazda)</td><td>Açık rıza (m.6/2)</td><td>Açık rıza (m.9/2-a)</td></tr>
+          <tr><td>"Dün gece" uyku kartını göstermek</td><td>Uyku verisi (cihazda)</td><td>Açık rıza (m.6)</td><td>Açık rıza (m.9/2-a)</td></tr>
           <tr><td>Onay kayıtlarını tutmak, hukuki taleplere yanıt vermek</td><td>Onay kaydı, yazışmalar</td><td>Hukuki yükümlülük (m.5/2-ç), hakkın tesisi ve korunması (m.5/2-e)</td><td>Hukuki yükümlülük (m.6/1-c), meşru menfaat (m.6/1-f)</td></tr>
-          <tr><td>Hataları bulmak, güvenliği sağlamak, kötüye kullanımı önlemek</td><td>Hata verileri, App Check belirteci</td><td>Meşru menfaat (m.5/2-f)</td><td>Meşru menfaat (m.6/1-f)</td></tr>
-          <tr><td>Uygulamanın nasıl kullanıldığını ölçmek ve geliştirmek</td><td>Kullanım verileri</td><td>Meşru menfaat (m.5/2-f)</td><td>Meşru menfaat (m.6/1-f)</td></tr>
+          <tr><td>Güvenliği sağlamak, kötüye kullanımı önlemek</td><td>App Check belirteci</td><td>Meşru menfaat (m.5/2-f)</td><td>Meşru menfaat (m.6/1-f)</td></tr>
+          <tr><td>Hata raporu (Crashlytics) — isteğe bağlı</td><td>Hata verileri</td><td>Açık rıza (m.5/1)</td><td>Açık rıza (m.6/1-a)</td></tr>
+          <tr><td>Kullanım ölçümü (Analytics) — isteğe bağlı</td><td>Kullanım verileri</td><td>Açık rıza (m.5/1)</td><td>Açık rıza (m.6/1-a)</td></tr>
           <tr><td>Hatırlatma bildirimleri göndermek</td><td>Bildirim belirteci, bildirim tercihleri</td><td>Sözleşmenin ifası (m.5/2-c)</td><td>Sözleşmenin ifası (m.6/1-b)</td></tr>
           <tr><td>Destek taleplerini yanıtlamak</td><td>İletişim verileri</td><td>Sözleşmenin ifası ve meşru menfaat</td><td>Sözleşmenin ifası ve meşru menfaat</td></tr>
         </tbody>
@@ -188,7 +190,7 @@
     <p>Bunların dışında verilerini yalnızca yasal bir zorunluluk olduğunda yetkili kamu kurum ve kuruluşlarıyla veya açık talebin üzerine paylaşırız. <strong>Uyku verisi hiçbir üçüncü tarafla paylaşılmaz.</strong></p>
 
     <h2>5. Yurt dışına aktarım</h2>
-    <p>Firebase ve RevenueCat sunucuları Türkiye dışında (ABD ve Avrupa Birliği dahil) bulunabilir. Bu nedenle hesap, abonelik, kullanım ve hata verilerin yurt dışına aktarılır. Bu aktarımları KVKK m.9 ve Kişisel Verilerin Yurt Dışına Aktarılmasına İlişkin Usul ve Esaslar Hakkında Yönetmelik kapsamında öngörülen şartlara ve <strong>uygun güvencelere</strong> dayanarak yaparız. AB/AEA'daki kullanıcılar için Avrupa Komisyonu'nun standart sözleşme maddeleri ve ilgili yeterlilik kararları uygulanır.</p>
+    <p>Firebase ve RevenueCat sunucuları Türkiye dışında (ABD ve Avrupa Birliği dahil) bulunabilir. Bu nedenle hesap, abonelik, kullanım ve hata verilerin yurt dışına aktarılır. Bu aktarımları KVKK m.9 ve Kişisel Verilerin Yurt Dışına Aktarılmasına İlişkin Usul ve Esaslar Hakkında Yönetmelik kapsamında öngörülen şartlara ve <strong>uygun güvencelere</strong> dayanarak yaparız; kullanım ölçümü ve hata raporu aktarımı ayrıca verdiğin isteğe bağlı rızana dayanır. AB/AEA'daki kullanıcılar için Avrupa Komisyonu'nun standart sözleşme maddeleri ve ilgili yeterlilik kararları uygulanır.</p>
 
     <h2>6. Saklama süreleri</h2>
     <div class="anima-table-wrap">
@@ -257,7 +259,7 @@
     </ul>
 
     <h2>1. Data controller</h2>
-    <p><strong>Controller:</strong> GezegenselCore<br /><strong>Email:</strong> <a href="mailto:support@gezegenselcore.com">support@gezegenselcore.com</a></p>
+    <p><strong>Controller:</strong> Yasemin ÇOPUR (GezegenselCore brand; Türkiye)<br /><strong>Email:</strong> <a href="mailto:support@gezegenselcore.com">support@gezegenselcore.com</a></p>
     <p>GezegenselCore is the brand of the developer that offers Anima on Google Play and the Apple App Store. "We" in this policy means the controller.</p>
 
     <h2>2. Data we process</h2>
@@ -296,6 +298,7 @@
       <li><strong>Firebase App Check:</strong> a device attestation token from Google Play Integrity on Android or Apple App Attest on iPhone, used to confirm requests come from the genuine, unmodified app.</li>
       <li><strong>Firebase Cloud Messaging:</strong> a device-specific notification token used to deliver notifications (stored in Cloud Firestore). On iPhone, notifications are delivered through the Apple Push Notification service.</li>
     </ul>
+    <p>Firebase Analytics and Crashlytics are <strong>optional and off by default</strong>: they run only if you tick the separate (unticked) box on the consent screen or switch them on in Profile → Privacy & Data. While off, this data is not collected and the Analytics app instance ID is not passed to RevenueCat. You can switch them off at any time; doing so resets the Analytics identifier on your device and deletes crash reports that have not yet been sent. Data already sent is deleted at the end of its retention period (section 6). Declining or withdrawing consent does not limit any feature of the app.</p>
     <h3>2.6 Support messages</h3>
     <p>If you email us, we process your email address and the content of your message to answer your request.</p>
     <h3>2.7 Data we do not collect</h3>
@@ -308,10 +311,11 @@
         <tbody>
           <tr><td>Creating your account, sign-in and profile</td><td>Account and profile data</td><td>Performance of a contract (Art. 6(1)(b))</td><td>Establishment and performance of a contract (Art. 5/2-c)</td></tr>
           <tr><td>Providing and verifying Anima Pro</td><td>Subscription data, user ID</td><td>Performance of a contract (Art. 6(1)(b))</td><td>Performance of a contract (Art. 5/2-c)</td></tr>
-          <tr><td>Showing the "Last night" sleep card</td><td>Sleep data (on device)</td><td>Explicit consent (Art. 9(2)(a))</td><td>Explicit consent (Art. 6/2)</td></tr>
+          <tr><td>Showing the "Last night" sleep card</td><td>Sleep data (on device)</td><td>Explicit consent (Art. 9(2)(a))</td><td>Explicit consent (Art. 6)</td></tr>
           <tr><td>Keeping consent records and handling legal claims</td><td>Consent record, correspondence</td><td>Legal obligation (Art. 6(1)(c)), legitimate interests (Art. 6(1)(f))</td><td>Legal obligation (Art. 5/2-ç), establishing and protecting rights (Art. 5/2-e)</td></tr>
-          <tr><td>Fixing errors, keeping the service secure, preventing abuse</td><td>Diagnostic data, App Check token</td><td>Legitimate interests (Art. 6(1)(f))</td><td>Legitimate interests (Art. 5/2-f)</td></tr>
-          <tr><td>Understanding how the app is used and improving it</td><td>Usage data</td><td>Legitimate interests (Art. 6(1)(f))</td><td>Legitimate interests (Art. 5/2-f)</td></tr>
+          <tr><td>Keeping the service secure, preventing abuse</td><td>App Check token</td><td>Legitimate interests (Art. 6(1)(f))</td><td>Legitimate interests (Art. 5/2-f)</td></tr>
+          <tr><td>Crash reports (Crashlytics) — optional</td><td>Diagnostic data</td><td>Consent (Art. 6(1)(a))</td><td>Explicit consent (Art. 5/1)</td></tr>
+          <tr><td>Usage measurement (Analytics) — optional</td><td>Usage data</td><td>Consent (Art. 6(1)(a))</td><td>Explicit consent (Art. 5/1)</td></tr>
           <tr><td>Sending reminder notifications</td><td>Notification token, notification preferences</td><td>Performance of a contract (Art. 6(1)(b))</td><td>Performance of a contract (Art. 5/2-c)</td></tr>
           <tr><td>Answering support requests</td><td>Contact data</td><td>Performance of a contract and legitimate interests</td><td>Performance of a contract and legitimate interests</td></tr>
         </tbody>
@@ -336,7 +340,7 @@
     <p>Apart from this, we share data only with competent authorities when legally required, or at your explicit request. <strong>Sleep data is never shared with any third party.</strong></p>
 
     <h2>5. International transfers</h2>
-    <p>Firebase and RevenueCat servers may be located outside your country, including in the United States and the European Union. Your account, subscription, usage and diagnostic data are therefore transferred internationally. For users in the EU/EEA and UK, these transfers rely on the European Commission's Standard Contractual Clauses and applicable adequacy decisions (such as the EU-U.S. Data Privacy Framework, where the recipient is certified). For users in Turkey, transfers rely on the conditions and appropriate safeguards set out in Article 9 of the KVKK.</p>
+    <p>Firebase and RevenueCat servers may be located outside your country, including in the United States and the European Union. Your account, subscription, usage and diagnostic data are therefore transferred internationally. For users in the EU/EEA and UK, these transfers rely on the European Commission's Standard Contractual Clauses and applicable adequacy decisions (such as the EU-U.S. Data Privacy Framework, where the recipient is certified). For users in Turkey, transfers rely on the conditions and appropriate safeguards set out in Article 9 of the KVKK; transfers of usage measurement and crash reports additionally rely on your optional consent.</p>
 
     <h2>6. Retention</h2>
     <div class="anima-table-wrap">
