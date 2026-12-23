@@ -123,29 +123,8 @@ function renderPolicy(raw) {
 /* ---------- ortak parçalar ---------- */
 
 function gtagSnippet() {
-  return `  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18302657879"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-18302657879');
-  </script>
-  <script>
-    function gtag_report_conversion(url) {
-      try {
-        if (typeof gtag === 'function') {
-          gtag('event', 'conversion', {
-            'send_to': 'AW-18302657879/RsCVCOjIhPkcENfKsZdE'
-          });
-        }
-      } catch (e) {}
-      if (typeof url !== 'undefined' && url) {
-        window.location.href = url;
-      }
-      return false;
-    }
-  </script>
+  // KVKK/GDPR: Google Ads etiketi yalnız çerez bildiriminde "Kabul et" ile yüklenir (assets/consent.js).
+  return `  <script src="/assets/consent.js" defer></script>
 `;
 }
 
